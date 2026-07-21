@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative HTML Slides"
+  short_description: "Build polished, themed HTML slide decks"
+  default_prompt: "Use $create-html-slides to create a polished, responsive HTML slideshow from my content."
